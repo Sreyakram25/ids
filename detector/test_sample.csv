@@ -1,0 +1,5 @@
+frame.len,ip.proto,tcp.len,tcp.flags,tcp.window_size,ip.ttl,udp.length
+114,6,40,0x0018,16383,64,0
+74,6,0,0x0010,252,64,0
+86,17,0,0x0000,0,64,32
+91,6,0,0x0010,512,64,0
